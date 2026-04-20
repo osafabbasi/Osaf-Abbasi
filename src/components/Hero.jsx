@@ -21,9 +21,9 @@ function Hero() {
         style={{ backgroundImage: `url(${fanart})` }}
       ></div>
 
-      <div className='absolute inset-0 flex flex-col  justify-center items-center text-center'>
-        <div className='text-md sm:text-xl md:text-3xl tracking-[20px] text-red-100'>
-          2D ARTIST
+      <div className=' absolute inset-0 flex flex-col  justify-center items-center text-center'>
+        <div className='text-md sm:text-xl md:text-3xl tracking-widest text-red-100'>
+          2D ARTIST AND FRONT END DEV
         </div>
 
         <div className='text-3xl sm:text-7xl md:text-9xl tracking-[8px] font-bold
