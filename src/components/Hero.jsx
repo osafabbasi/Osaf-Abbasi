@@ -11,7 +11,7 @@ function Hero() {
       {/* mobile */}
      <img
   src={fanartMobile}
-  className='md:hidden block w-full h-auto object-cover'
+  className='md:hidden block w-full  object-cover'
   alt="fanart"
 />
 
