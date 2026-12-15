@@ -7,7 +7,10 @@ const dragon = "https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797275491/dr
 const knight ="https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797275282/knight_szmqsr.jpg"
 const bustshotCouple = "https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797275255/bustshot-colored_ibyjhy.jpg"
 const turtle = "https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797275240/turtlecoor_bzydgu.jpg"
-
+const EbaadCats = "https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797370531/ebaad_ghjhzl.jpg"
+const dramaticLightning = "https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797370671/resident-evil_doa2rx.jpg"
+const AnthroUzair = "https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797370798/anthro-uzair_xoewft.jpg"
+const AlienGirl = "https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797370925/space_m7z0iv.jpg"
 // images for second section
 
 const sprite1 ="https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797278417/first-pose_bkjpa8.png"
@@ -16,6 +19,9 @@ const sprite3 = "https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797278420/p
 const gamesprite =" https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797278836/Untitled-1-_2_gcerrp.png"
 const ConceptPixelArt1 ="https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797279061/Sprite-0001_ysiwj6.gif"
 const ConceptPixelArt2 = "https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797279063/Sprite-0002_vd0xjm.gif"
+const Warhammer1 = "https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797279302/attack_ca0xe8.gif"
+const Warhammer2 = "https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797279303/idle_b26vab.gif"
+const GameMap = "https://res.cloudinary.com/dvvsvjpmj/image/upload/v1797370425/pixel-city_v7tceo.jpg"
 
 
 export const characterArt = [
@@ -57,6 +63,15 @@ export const characterArt = [
     tags: ["Anime", "Character Design"],
   },
    {
+    id: 9,
+    title: "Fantasy Character",
+    image:  dramaticLightning,
+    description: "A fantasy character artwork.It is a fantasy art of a character from hero forge",
+    software: "Ibis Paint X",
+    year: "2026",
+    tags: ["Fantasy", "Illustration"],
+  },
+   {
     id: 5,
     title: "Concept Art of A DND character",
     image:traitor,
@@ -67,8 +82,27 @@ export const characterArt = [
   },
   {
     id: 6,
+    title: "Concept Art of A DND character",
+    image:EbaadCats,
+    description: "Client Asked for a DND character who is inspired by a viking and has dragon inspired outfit",
+    software: "Adobe Photoshop",
+    year: "2026",
+    tags: ["Fantasy", "Illustration"],
+  },
+ 
+  {
+    id: 7,
     title: "Concept Art of A Dragon OC",
     image: dragon,
+    description: "A Concept art of an OC of my client",
+    software: "Adobe Photoshop",
+    year: "2026",
+    tags: ["Fantasy", "Illustration"],
+  },
+   {
+    id: 11,
+    title: "Concept Art of A Dragon OC",
+    image: AlienGirl,
     description: "A Concept art of an OC of my client",
     software: "Adobe Photoshop",
     year: "2026",
@@ -82,7 +116,17 @@ export const characterArt = [
     software: "Ibis Paint X",
     year: "2026",
     tags: ["Fantasy", "Illustration"],
-  }
+  },
+    {
+    id: 10,
+    title: "Fantasy Character",
+    image:  AnthroUzair,
+    description: "A fantasy character artwork.It is a fantasy art of a character from hero forge",
+    software: "Ibis Paint X",
+    year: "2026",
+    tags: ["Fantasy", "Illustration"],
+  },
+   
 ];
 
 export const PixelArts = [
@@ -135,6 +179,33 @@ export const PixelArts = [
     id: 6,
     title: "Pixel Art Sprite for a game dev",
     image: ConceptPixelArt2,
+    description: "A game dev reached out on me on fiverr to commision me for this character of his game",
+    software: "Adobe Photoshop",
+    year: "2026",
+    tags: ["Pixel Art", "sprite"],
+  },
+  {
+    id: 7,
+    title: "Pixel Art Sprite for a game dev",
+    image: Warhammer1,
+    description: "A game dev reached out on me on fiverr to commision me for this character of his game",
+    software: "Adobe Photoshop",
+    year: "2026",
+    tags: ["Pixel Art", "sprite"],
+  },
+  {
+    id: 8,
+    title: "Pixel Art Sprite for a game dev",
+    image: Warhammer2,
+    description: "A game dev reached out on me on fiverr to commision me for this character of his game",
+    software: "Adobe Photoshop",
+    year: "2026",
+    tags: ["Pixel Art", "sprite"],
+  },
+  {
+    id: 9,
+    title: "Pixel Art Sprite for a game dev",
+    image: GameMap,
     description: "A game dev reached out on me on fiverr to commision me for this character of his game",
     software: "Adobe Photoshop",
     year: "2026",

@@ -22,6 +22,7 @@ function App() {
    <Slider sliderText={['MY PREVIOUS WORKS','MY PREVIOUS WORKS']}/>
 
    {/* first art section */}
+   <section id='CharacterArt'>
     <ArtGallery
         title="Character Arts"
         subtitle="My character illustrations"
@@ -29,7 +30,9 @@ function App() {
          onViewerChange={setViewerOpen}
         
       />
+      </section>
       {/* second art section */}
+      <section id='PixelArt'>
         <ArtGallery
         title="Pixel Arts"
         subtitle="My Pixel Art Illustrations"
@@ -37,6 +40,7 @@ function App() {
          onViewerChange={setViewerOpen}
         
       />
+      </section>
     </>
   )
 }
