@@ -6,7 +6,7 @@ import Navbar from './components/Navbar'
 import ArtGallery from './components/ArtGallery'
 import {
   characterArt,
-  bookCovers
+  PixelArts
 } from './data/ArtData'
 
 function App() {
@@ -20,14 +20,23 @@ function App() {
    <Slider sliderText={['CREATIVE FRONT END DEVELOPER','CREATIVE Digital Artist/Illustrator']}/>
     <Sectwo /> 
    <Slider sliderText={['MY PREVIOUS WORKS','MY PREVIOUS WORKS']}/>
+
+   {/* first art section */}
     <ArtGallery
-        title="Character Art"
+        title="Character Arts"
         subtitle="My character illustrations"
         artworks={characterArt}
          onViewerChange={setViewerOpen}
         
       />
-       
+      {/* second art section */}
+        <ArtGallery
+        title="Pixel Arts"
+        subtitle="My Pixel Art Illustrations"
+        artworks={PixelArts}
+         onViewerChange={setViewerOpen}
+        
+      />
     </>
   )
 }
